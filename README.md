@@ -26,8 +26,8 @@ Inspired by the foundational call to read, seek, and verify knowledge (*Iqra*), 
 
 ## 🛠 Tech Stack
 
-* **Framework:** Laravel 11 / 12 (PHP 8.3+)
-* **Queues & Workers:** Redis + Laravel Horizon (async AI review & citation verification jobs)
+* **Framework:** Laravel 13+
+*  **Queues & Workers:** Redis + Laravel Horizon (async AI review & citation verification jobs)
 * **Database & Search:** PostgreSQL (`pgvector` for semantic similarity checks) + Meilisearch
 * **Scholarly APIs:** OpenAlex API, Crossref REST API, ORCID OAuth
 
