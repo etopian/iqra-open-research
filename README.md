@@ -2,6 +2,10 @@
 
 **Iqra Open Research** is an open-source, self-hostable scholarly publishing platform built with **Laravel**—designed so **anyone can launch and run their own open-access, AI-reviewed journal**.
 
+Integrated here:
+* https://github.com/etopian/paxianism
+* https://www.paxianism.com
+
 Inspired by the foundational call to read, seek, and verify knowledge (*Iqra*), this engine removes the heavy financial and technical barriers of traditional academic publishing. Whether you are launching an integrated science flagship, a niche university journal, or a community research archive, Iqra Open Research provides a complete, turnkey workflow from manuscript submission to verified **Creative Commons (CC-BY 4.0)** publication.
 
 ---
